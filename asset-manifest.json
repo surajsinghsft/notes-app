@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/surajsinghsft/notes-app.git/static/css/main.974c0610.css",
+    "main.js": "/surajsinghsft/notes-app.git/static/js/main.a60f3126.js",
+    "static/js/787.9243050f.chunk.js": "/surajsinghsft/notes-app.git/static/js/787.9243050f.chunk.js",
+    "index.html": "/surajsinghsft/notes-app.git/index.html",
+    "main.974c0610.css.map": "/surajsinghsft/notes-app.git/static/css/main.974c0610.css.map",
+    "main.a60f3126.js.map": "/surajsinghsft/notes-app.git/static/js/main.a60f3126.js.map",
+    "787.9243050f.chunk.js.map": "/surajsinghsft/notes-app.git/static/js/787.9243050f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.974c0610.css",
+    "static/js/main.a60f3126.js"
+  ]
+}
